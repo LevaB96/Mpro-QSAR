@@ -1,5 +1,9 @@
 # Mpro-QSAR: Real-Time Machine Learning Web Platform for SARS-CoV-2 Mpro Inhibitor Screening
 
+- **Live Web App**: https://streamlit.app
+- **Source Code**: https://github.com
+- **Zenodo Archive (DOI)**: https://doi.org
+
 Interactive Streamlit web application for predicting inhibitory potency ($pIC_{50}$) and binary activity class (`Active (≥ 6.0)` / `Inactive (< 6.0)`) against the SARS-CoV-2 main protease ($M^{\text{pro}}$ / $3CL^{\text{pro}}$).
 
 ## Features
