@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use Mpro-QSAR in your research, please cite it as below."
+title: "Mpro-QSAR: Real-Time Machine Learning Web Platform for SARS-CoV-2 Mpro Inhibitor Screening"
+version: 1.0.0
+date-released: 2026-12-19
+license: MIT
+authors:
+  - family-names: "Boido"
+    given-names: "Frederic Leva"
+    email: "levafredericboido@gmail.com"
+    affiliation: "Laboratory of Quantum Theory and Applications (LQTA), Faculty of Science, University of Ngaoundéré, Cameroon"
+  - family-names: "Haiwang"
+    given-names: "Djefoulna Victorien Hermann"
+    email: "haiwanghermann@gmail.com"
+    affiliation: "Laboratory of Quantum Theory and Applications (LQTA), Faculty of Science, University of Ngaoundéré, Cameroon"
+  - family-names: "Fifen"
+    given-names: "Jean Jules"
+    email: "julesfifen@gmail.com"
+    affiliation: "Laboratory of Quantum Theory and Applications (LQTA), Faculty of Science, University of Ngaoundéré, Cameroon"
+keywords:
+  - SARS-CoV-2
+  - Mpro
+  - 3CLpro
+  - QSAR
+  - pIC50
+  - cheminformatics
+  - RDKit
+  - Streamlit
