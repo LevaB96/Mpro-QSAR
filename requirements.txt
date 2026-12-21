@@ -1,8 +1,8 @@
 streamlit
-numpy
-pandas
+numpy==2.5.1
+pandas==3.0.3
 pillow
-joblib
+joblib==1.5.3
 rdkit
-scikit-learn
-xgboost
+scikit-learn==1.9.0
+xgboost==3.4.0
